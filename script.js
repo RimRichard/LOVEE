@@ -1,13 +1,13 @@
 const messages = [
     "Khó thặc á chớ",
     "Ơ kìa",
-    "Ủa thiệt hả? 😳",
-    "Nghĩ lại chút đi mò 🥺",
-    "Bùn thiệt luôn đó 😞",
-    "Nàooo, Phạttt nè 💔",
-    "Anh đùa mò, chớ ai mà nỡ",
-    "iii mò Nơ Nơ cô nương",
-    "Ô lô ấn đến đây ròi sao, anh đành dừng hoi 💔",
+    "ơ kìa😳",
+    "Nghĩ lại chút đi 🥺",
+    "Bùn thiệt luôn đó😞",
+    "Nàooo, 💔",
+    "đùa, chớ ai mà nỡ",
+    "oh no",
+    "Ô lô ấn đến đây rồi sao💔",
     "Nah đùa á, say yesssss iii"
 ];
 
